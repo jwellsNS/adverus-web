@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adverus: Autonomous Microsoft 365 Pentesting</title>
+<meta name="description" content="Adverus autonomously runs real attacker behavior across your Microsoft 365 and Entra ID tenant, proves the blast radius of one stolen login, and gives you the exact fixes.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Adverus: Autonomous Microsoft 365 Pentesting">
+<meta property="og:description" content="Adverus autonomously runs real attacker behavior across your Microsoft 365 and Entra ID tenant, proves the blast radius of one stolen login, and gives you the exact fixes.">
+<meta name="theme-color" content="#0e0c0c">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+
+<header class="top">
+  <div class="wrap wide">
+    <a class="brand" href="#home">
+      <svg width="34" height="28" viewBox="0 0 44 36" fill="none" aria-hidden="true"><defs><linearGradient id="adv-a" x1="2" y1="6" x2="40" y2="34" gradientUnits="userSpaceOnUse"><stop stop-color="#ff5a60"/><stop offset="1" stop-color="#c2151c"/></linearGradient></defs><path d="M22 2 L43 34 L1 34 Z" fill="url(#adv-a)"/><path d="M22 2 L43 34 L22 34 Z" fill="#000" fill-opacity=".22"/><path d="M22 16 L30 34 L14 34 Z" fill="#0e0c0c"/></svg>
+      <span>Adverus</span>
+    </a>
+    <nav aria-label="Main">
+      <a class="l" href="#home" data-nav="home" aria-current="page">Home</a>
+      <a class="l" href="#playbook" data-nav="playbook">Playbook</a>
+      <a class="l" href="#team" data-nav="team">Team</a>
+      <a class="btn" href="#contact" hidden>Learn More</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===================== HOME ===================== -->
+<main class="page" id="home">
+
+
+<section class="hero">
+  <div class="wrap wide">
+    <div class="copy">
+      <p class="eyebrow" style="font-size:17px;letter-spacing:.14em;margin-bottom:22px">Autonomous Microsoft 365 pentesting</p>
+      <h1 class="h1" style="font-size:clamp(36px,4vw,56px);line-height:1.05">Test your tenant<br><span class="red">like an attacker would.</span></h1>
+      <ol class="pts">
+        <li><span class="n">01</span><p>Adverus autonomously executes <b>real attacker behavior</b> across your Microsoft 365 tenant, including Exchange, OneDrive, SharePoint, Teams, Power Platform and Copilot, then follows the roles, groups and apps in Entra ID that turn one login into wider control.</p></li>
+        <li><span class="n">02</span><p>It proves <b>your blast radius</b> before an attacker does and hands you <b>the remediation steps</b> to fix it.</p></li>
+        <li><span class="n">03</span><p>Test again <b>from different users and roles</b>, and <b>after every change or fix</b>, to prove the tenant is still holding over time, not just on one day.</p></li>
+      </ol>
+      <div class="cta cta-n">
+        <a class="btn" href="#playbook">See the Playbook <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+    <div class="hero-r">
+    <div class="diagram">
+      <svg viewBox="10 0 690 440" role="img" aria-label="Illustration of an attack path. Left of a dividing line is what one compromised user can access: roles, groups and apps already held in Entra ID, plus Exchange, OneDrive and SharePoint, Teams, and Power Platform and Copilot. On the line, a credential found in that content is replayed. Right of the line is the blast radius: Entra ID privileged roles, Global Admin and sensitive data, with one attempt blocked by Conditional Access.">
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#ed1c24"/></marker>
+          <linearGradient id="br" x1="0" x2="1"><stop offset="0" stop-color="#d9141c" stop-opacity=".09"/><stop offset="1" stop-color="#d9141c" stop-opacity="0"/></linearGradient></defs>
+        <rect x="326" y="0" width="374" height="440" fill="url(#br)"/>
+        <path class="dv" d="M326,10 L326,430"/>
+        <text x="168.0" y="24" class="zh" text-anchor="middle">ONE USER'S ACCESS</text>
+        <text x="513.0" y="24" class="zh red" text-anchor="middle">BLAST RADIUS</text>
+        <rect class="grp" x="350" y="40" width="208" height="134" rx="12"/>
+        <text x="362" y="57" class="gl">ENTRA ID · IDENTITY &amp; APPS</text>
+        <g class="ln fd">
+          <path class="l" style="--d:.1s" pathLength="1" d="M70,215 C72,140 84,78 140,78 L188,78" marker-end="url(#ah)"/>
+          <path class="l" style="--d:.14s" pathLength="1" d="M86,232 C130,232 134,160 188,160" marker-end="url(#ah)"/>
+          <path class="l" style="--d:.18s" pathLength="1" d="M86,238 C126,238 136,232 188,232" marker-end="url(#ah)"/>
+          <path class="l" style="--d:.22s" pathLength="1" d="M86,244 C112,244 118,304 188,304" marker-end="url(#ah)"/>
+          <path class="l" style="--d:.26s" pathLength="1" d="M86,250 C130,250 120,376 188,376" marker-end="url(#ah)"/>
+          <path class="l" style="--d:.6s" pathLength="1" d="M230,160 C298,160 324,212 324,261" marker-end="url(#ah)"/>
+          <path class="l" style="--d:.65s" pathLength="1" d="M230,232 C296,232 292,278 305,278" marker-end="url(#ah)"/>
+          <path class="l" style="--d:.7s" pathLength="1" d="M230,304 C278,304 276,288 305,288" marker-end="url(#ah)"/>
+          <path class="l" style="--d:.6s" pathLength="1" d="M230,78 L366,78 C394,78 410,90 414,107" marker-end="url(#ah)"/>
+          <path class="l" style="--d:1.1s" pathLength="1" d="M345,275 C364,268 354,128 397,128" marker-end="url(#ah)"/>
+          <path class="l" style="--d:1.5s" pathLength="1" d="M439,128 C472,128 470,92 491,92" marker-end="url(#ah)"/>
+          <path style="--d:1.9s" pathLength="1" stroke-width="3" d="M533,92 L571,92"/>
+                  <path class="hd" style="--d:.1s;offset-path:path('M70,215 C72,140 84,78 140,78 L188,78')" d="M-8,-5 L1,0 L-8,5z"/>
+          <path class="hd" style="--d:.14s;offset-path:path('M86,232 C130,232 134,160 188,160')" d="M-8,-5 L1,0 L-8,5z"/>
+          <path class="hd" style="--d:.18s;offset-path:path('M86,238 C126,238 136,232 188,232')" d="M-8,-5 L1,0 L-8,5z"/>
+          <path class="hd" style="--d:.22s;offset-path:path('M86,244 C112,244 118,304 188,304')" d="M-8,-5 L1,0 L-8,5z"/>
+          <path class="hd" style="--d:.26s;offset-path:path('M86,250 C130,250 120,376 188,376')" d="M-8,-5 L1,0 L-8,5z"/>
+          <path class="hd" style="--d:.6s;offset-path:path('M230,160 C298,160 324,212 324,261')" d="M-8,-5 L1,0 L-8,5z"/>
+          <path class="hd" style="--d:.65s;offset-path:path('M230,232 C296,232 292,278 305,278')" d="M-8,-5 L1,0 L-8,5z"/>
+          <path class="hd" style="--d:.7s;offset-path:path('M230,304 C278,304 276,288 305,288')" d="M-8,-5 L1,0 L-8,5z"/>
+          <path class="hd" style="--d:.6s;offset-path:path('M230,78 L366,78 C394,78 410,90 414,107')" d="M-8,-5 L1,0 L-8,5z"/>
+          <path class="hd" style="--d:1.1s;offset-path:path('M345,275 C364,268 354,128 397,128')" d="M-8,-5 L1,0 L-8,5z"/>
+          <path class="hd" style="--d:1.5s;offset-path:path('M439,128 C472,128 470,92 491,92')" d="M-8,-5 L1,0 L-8,5z"/>
+        </g>
+        <g class="fd"><path class="blk" d="M345,289 C406,294 422,324 457,324" marker-end="url(#ah)"/></g>
+        <g class="nd src"><rect x="39.0" y="215.0" width="46" height="46" rx="9"/><g transform="translate(52.5,228.5) scale(.79)" class="ic"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/></g></g>
+        <g class="nd "><rect x="190.0" y="59.0" width="38" height="38" rx="9"/><g transform="translate(199.5,68.5) scale(.79)" class="ic"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.5-1.5 1.7-2 3-2s2.5.5 3 2M15 10h3M15 14h3"/></g></g>
+        <g class="nd "><rect x="190.0" y="141.0" width="38" height="38" rx="9"/><g transform="translate(199.5,150.5) scale(.79)" class="ic"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></g>
+        <g class="nd "><rect x="190.0" y="213.0" width="38" height="38" rx="9"/><g transform="translate(199.5,222.5) scale(.79)" class="ic"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></g></g>
+        <g class="nd "><rect x="190.0" y="285.0" width="38" height="38" rx="9"/><g transform="translate(199.5,294.5) scale(.79)" class="ic"><path d="M4 5h16v11H9l-5 4z"/></g></g>
+        <g class="nd "><rect x="190.0" y="357.0" width="38" height="38" rx="9"/><g transform="translate(199.5,366.5) scale(.79)" class="ic"><rect x="3" y="4" width="8" height="6" rx="1.5"/><rect x="13" y="14" width="8" height="6" rx="1.5"/><path d="M7 10v3a2 2 0 0 0 2 2h4"/></g></g>
+        <g class="nd hit"><rect x="307.0" y="263.0" width="38" height="38" rx="9"/><g transform="translate(316.5,272.5) scale(.79)" class="ic"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/></g></g>
+        <g class="nd hit"><rect x="399.0" y="109.0" width="38" height="38" rx="9"/><g transform="translate(408.5,118.5) scale(.79)" class="ic"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-5.5 6.5-5.5s6.5 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5c2.5 0 4.5 1.5 4.5 4.5"/></g></g>
+        <g class="nd hit"><rect x="459.0" y="305.0" width="38" height="38" rx="9"/><g transform="translate(468.5,314.5) scale(.79)" class="ic"><path d="M12 3 5 6v5c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/></g></g>
+        <g class="nd hit"><rect x="493.0" y="73.0" width="38" height="38" rx="9"/><g transform="translate(502.5,82.5) scale(.79)" class="ic"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></g></g>
+        <g class="nd hit imp"><rect x="573" y="44" width="116" height="96" rx="10"/><g transform="translate(621.5,54) scale(.79)" class="ic"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></g></g>
+        <text x="62" y="282" class="lb">Compromised</text><text x="62" y="296" class="lb">user</text>
+        <text x="209" y="115" class="lb">Roles, groups &amp; apps</text>
+        <text x="209" y="197" class="lb">Exchange</text>
+        <text x="209" y="269" class="lb">OneDrive / SharePoint</text>
+        <text x="209" y="341" class="lb">Teams</text>
+        <text x="209" y="413" class="lb">Power Platform / Copilot</text>
+        <text x="342" y="320" class="lb">Credential found</text><text x="342" y="334" class="lb">and replayed</text>
+        <text x="418" y="165" class="lb">Privileged roles</text>
+        <text x="478" y="361" class="lb red">BLOCKED</text><text x="478" y="375" class="lb sub">Conditional Access</text>
+        <text x="512" y="129" class="lb">Global Admin</text>
+        <text x="631" y="96" class="lb">Impact:</text><text x="631" y="111" class="lb">Sensitive data &amp;</text><text x="631" y="126" class="lb">tenant control</text>
+        <g class="an"><text x="631" y="160" text-anchor="middle">TENANT-WIDE</text></g>
+        <text x="686" y="430" class="cap" text-anchor="end">ILLUSTRATIVE EXAMPLE</text>
+      </svg>
+      <div class="dmob steps">
+        <div><div class="rail"><i></i><b></b></div><div class="tx"><p>Compromised user</p><p>One user login</p></div></div>
+        <div><div class="rail"><i></i><b></b></div><div class="tx"><p>Exchange, OneDrive, SharePoint, Teams, Power Platform and Copilot</p><p>One user's access: mail, files, chats, apps and agents</p></div></div>
+        <div class="hot"><div class="rail"><i></i><b></b></div><div class="tx"><p>Credential found and replayed</p><p>Or roles, groups and apps the user already holds</p></div></div>
+        <div class="hot"><div class="rail"><i></i><b></b></div><div class="tx"><p>Entra ID: privileged roles (PIM / Admin)</p><p>The blast radius begins</p></div></div>
+        <div class="hot"><div class="rail"><i></i><b></b></div><div class="tx"><p>Global Admin escalation</p><p>One attempt blocked by Conditional Access</p></div></div>
+        <div class="hot last"><div class="rail"><i></i></div><div class="tx"><p>Impact: sensitive data and tenant control</p><p>Blast radius: tenant-wide</p></div></div>
+      </div>
+    </div>
+      <div class="cta cta-w">
+        <a class="btn" href="#playbook">See the Playbook <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <div class="wrap pad">
+    <p class="eyebrow">Why it matters</p>
+    <h2 class="h2">Sooner or later, an attacker gets in. Know how big the blast radius is before it happens.</h2>
+    <p class="lede" style="max-width:none">A stolen login is almost inevitable, so the best preparation is to find out what an attacker could do once inside your tenant and what to change to minimize the damage.</p>
+    <div class="grid3 four">
+      <div class="card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+        <h3>Data they read</h3><p>Mail, files and Teams chats, often including other people's.</p>
+      </div>
+      <div class="card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/></svg>
+        <h3>Accounts they take</h3><p>Passwords and keys lying in that content open the next door.</p>
+      </div>
+      <div class="card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5L3 8Z"/></svg>
+        <h3>Control they gain</h3><p>Admin rights, and a way back in even after the password changes.</p>
+      </div>
+      <div class="card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2.4"/><circle cx="18" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><path d="M7.2 11 16 6.6M7.2 13 16 17.4"/></svg>
+        <h3>How far they spread</h3><p>From one account to other mailboxes, shared sites and the apps that run across the whole tenant.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="band">
+  <div class="wrap pad split">
+    <div style="flex:1 1 420px;min-width:0">
+      <p class="eyebrow">The attack path</p>
+      <h2 class="big">See the whole attack path before an attacker does.</h2>
+      <p class="lede" style="max-width:480px">One assumed-breach login, then the moves a real attacker makes (read, harvest, escalate, persist, and reach the data worth stealing) in the order they'd make it. Adverus proves what could be taken without taking any of it.</p>
+    </div>
+    <div class="matrix">
+      <div class="hd">
+        <div><p class="t">MITRE ATT&amp;CK TECHNIQUE MATRIX</p><p>TARGET: ENTRA ID &amp; MICROSOFT 365 TENANT</p></div>
+        <div style="text-align:right"><span class="tag-ok">STATUS: COMPLETED</span><p style="margin-top:8px">SCOPE: FULL PLAYBOOK</p></div>
+      </div>
+      <div class="rows">
+        <div><span class="id">T1087.004</span><span class="nm">Enumerate Directory &amp; Profiles</span><span class="tags"><span class="tag-hit">PROVEN</span><span class="tag-nt">READ ONLY</span></span></div>
+        <div><span class="id">T1114</span><span class="nm">Read Exchange Mailboxes &amp; Data</span><span class="tags"><span class="tag-hit">PROVEN</span><span class="tag-nt">READ ONLY</span></span></div>
+        <div><span class="id">T1552</span><span class="nm">Discover Credentials in Content</span><span class="tags"><span class="tag-hit">PROVEN</span><span class="tag-nt">READ ONLY</span></span></div>
+        <div><span class="id">T1098.003</span><span class="nm">Assign Privileged Directory Roles (PIM/Admin)</span><span class="tags"><span class="tag-hit">PROVEN</span><span class="tag-nt">CLEANED UP</span></span></div>
+        <div><span class="id">T1098.005</span><span class="nm">Register Secondary Login Factor (Persistence)</span><span class="tags"><span class="tag-ok">BLOCKED</span><span class="tag-nt">NO CHANGE</span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap" style="padding-top:64px;padding-bottom:64px">
+    <p class="eyebrow">Your security stack</p>
+    <h2 class="h2">Keep your security stack. <span class="red">Validate it with Adverus.</span></h2>
+    <p class="lede" style="max-width:none">Adverus works alongside your existing posture and detection tools, testing your controls against real attacker actions to show which attack paths they block and where gaps remain.</p>
+    <div class="stack">
+      <div class="card">
+        <p class="k">Posture and configuration</p>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+        <h3>How you are configured</h3>
+        <p>Settings, secure scores and best-practice gaps.</p>
+      </div>
+      <div class="card">
+        <p class="k">Detection and response</p>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4l3-8 4 16 3-8h6"/></svg>
+        <h3>What is happening now</h3>
+        <p>Alerts and response when an attack is underway.</p>
+      </div>
+      <div class="card adv">
+        <span class="tag">The missing piece</span>
+        <p class="k">Adverus penetration testing</p>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+        <h3>What an attacker could do</h3>
+        <p>The gaps an attacker could use, and proof of whether your controls stop them, before a breach.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="band how">
+  <div class="wrap pad">
+    <p class="eyebrow">How it works</p>
+    <h2 class="h2">A real attack, run safely, in four simple steps.</h2>
+    <ol class="flow">
+      <li><div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/></svg><h3>Pick a starting user</h3><p>Choose any user in the tenant. That's the attacker's way in.</p></div></li>
+      <li><div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg><h3>It attacks on its own</h3><p>Adverus signs in as them and works through the playbook of real attacker techniques.</p></div></li>
+      <li><div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h10a5 5 0 0 1 0 10H8"/><path d="m8 5-4 4 4 4"/></svg><h3>It cleans up</h3><p>Every change is reversed and double-checked. Nothing is left behind.</p></div></li>
+      <li><div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="m9 14 2 2 4-4"/></svg><h3>You get the fixes</h3><p>A plain-English report of what was reached, and exactly what to change.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap pad">
+    <p class="eyebrow">Ongoing testing</p>
+    <h2 class="h2">Test any user, any role, any time.</h2>
+    <p class="lede" style="max-width:none">Testing from one user is valuable, because it shows exactly what an attacker could reach from that login. But no two users in a tenant hold the same access. A front-line employee, a finance manager, a help desk technician and an executive each open a different path, and the tenant itself keeps changing as people join and leave, apps are granted new permissions and settings are adjusted. Adverus lets you test again from any user you choose, so you can see how the picture differs from one role to the next, confirm it still holds after every change, and check that each fix you make has closed the path it was meant to close.</p>
+    <div class="grid3 four">
+      <div class="card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-5.5 6.5-5.5s6.5 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5c2.5 0 4.5 1.5 4.5 4.5"/></svg>
+        <h3>Different users</h3>
+        <p>Start from a front-line employee, then a manager, then an executive. Each login reaches different mail, files and chats, and each test shows you that user's blast radius.</p>
+      </div>
+      <div class="card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/></svg>
+        <h3>Different role types</h3>
+        <p>A user with help desk rights or an admin role in Entra ID opens paths that an ordinary user cannot. Test those accounts to see how far their extra access goes.</p>
+      </div>
+      <div class="card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/></svg>
+        <h3>After every change</h3>
+        <p>A new application, a new admin or a new sharing link can open a door overnight. Test again to see whether it did.</p>
+      </div>
+      <div class="card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+        <h3>After every fix</h3>
+        <p>When you close a gap, test again from the same user to confirm the path is shut and the fix has held.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="band fin" id="contact">
+  <div class="wrap ftop" hidden>
+    <div style="flex:1.1 1 440px;min-width:0">
+      <p class="eyebrow">Learn more</p>
+      <h2>What could one stolen login reach <span class="red">in your tenant?</span></h2>
+      <p class="lede" style="max-width:520px">Tell us a little about yourself and we will be in touch to walk you through the platform.</p>
+      <ul class="walk">
+        <li><b>The platform.</b> How Adverus tests a Microsoft 365 tenant, starting from one user login.</li>
+        <li><b>The evidence.</b> The report it produces, showing what was reached and the proof behind each finding.</li>
+        <li><b>The fixes.</b> How it names the changes that close those paths, grouped by root cause and ranked by impact.</li>
+      </ul>
+    </div>
+    <div class="show">
+      <form id="lm-form" action="https://formspree.io/f/xoewpkpk" method="POST">
+        <input type="hidden" name="subject" value="Adverus: learn more request">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="label" style="margin-bottom:18px">Request more information</p>
+        <div class="row2">
+          <label>Name <span class="req" aria-hidden="true">*</span><input id="lm-name" name="name" type="text" autocomplete="name" required></label>
+          <label>Work email <span class="req" aria-hidden="true">*</span><input id="lm-email" name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <div class="row2">
+          <label>Company <span class="req" aria-hidden="true">*</span><input id="lm-company" name="company" type="text" autocomplete="organization" required></label>
+          <label>Job title<input id="lm-title" name="title" type="text" autocomplete="organization-title"></label>
+        </div>
+        <label>What would you like to know? <span class="opt">(optional)</span><textarea id="lm-message" name="message" rows="3"></textarea></label>
+        <p class="err" id="lm-err" role="alert" hidden></p>
+        <button class="btn" id="lm-submit" type="submit">Send request</button>
+        <p class="fine"><span class="req">*</span> Required.</p>
+      </form>
+      <div id="lm-done" role="status" tabindex="-1" style="outline:none" hidden>
+        <p class="label" style="margin-bottom:14px">Request sent</p>
+        <p style="margin:0">Thank you. We have your details and will be in touch soon.</p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap safe">
+    <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><div><h3>Safe on live tenants</h3><p>Nothing destructive. Data is read, never taken.</p></div></div>
+    <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><div><h3>A clear answer</h3><p>Each technique in the playbook comes back proven, blocked or ruled out.</p></div></div>
+    <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><div><h3>Hours, not weeks</h3><p>No pentester needed to run it.</p></div></div>
+    <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><div><h3>On your schedule</h3><p>Test as often as the tenant changes, starting from any user you choose. There is no per-test charge, so re-testing after every change and every fix costs nothing extra.</p></div></div>
+  </div>
+</section>
+</main>
+
+<!-- ===================== PLAYBOOK ===================== -->
+<main class="page" id="playbook">
+
+
+<section class="wrap wide phead">
+  <p class="eyebrow" style="margin-bottom:20px">The playbook</p>
+  <h1 class="h1" style="line-height:1.02">The attacker's playbook.</h1>
+  <p class="lede" style="font-size:21px;max-width:none">Attacker techniques across Microsoft 365 and Entra ID, grouped by what the attacker achieves and mapped to MITRE ATT&amp;CK. Each one runs under a controlled identity's authority.</p>
+</section>
+
+<section class="wrap wide groups">
+  <details open>
+    <summary>
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.8" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+      <div class="hd"><p class="label">01 · Recon &amp; data access</p><h2>See everything the user can</h2><p>Reads whatever the employee could, often more: colleagues', teams' and executives' mail, files and chats the access reaches.</p></div>
+      <span class="plus" aria-hidden="true">+</span>
+    </summary>
+    <ul>
+      <li><span>Read the Entra ID directory; enumerate users, groups and privileged accounts, and mine profiles for secrets</span><code>T1087.004</code></li>
+      <li><span>Read Exchange mailboxes, including others' where an acquired app permission allows</span><code>T1114</code></li>
+      <li><span>Read OneDrive and SharePoint files, libraries and sites</span><code>T1530 · T1213.002</code></li>
+      <li><span>Inspect Teams 1:1, group and meeting chats</span><code>T1213.005</code></li>
+      <li><span>Enumerate Power Platform apps, their stored connections and cross-environment sharing</span><code>T1526</code></li>
+      <li><span>Read Dataverse schema and records</span><code>T1213.006</code></li>
+      <li><span>Enumerate Copilot Studio agents and configuration</span><code>T1526</code></li>
+      <li><span>Query the Microsoft 365 Copilot Retrieval API for indexed content</span><code>T1213</code></li>
+      <li><span>Enumerate Intune devices, apps and compliance policies: the tenant-to-endpoint reach</span><code>T1526</code></li>
+      <li><span>Inspect Purview/DLP and Teams admin planes to measure protections a privileged compromise could weaken</span><code>T1526</code></li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/></svg></div>
+      <div class="hd"><p class="label">02 · Credential harvesting &amp; reuse</p><h2>Turn access into more access</h2><p>One breached user cascades into many, each opening more data and privilege.</p></div>
+      <span class="plus" aria-hidden="true">+</span>
+    </summary>
+    <ul>
+      <li><span>Find passwords, keys and tokens in readable Exchange, OneDrive and Teams content</span><code>T1552</code></li>
+      <li><span>Validate and replay discovered credentials against Microsoft, then continue as that identity</span><code>T1078.004 · T1550.001</code></li>
+      <li><span>Retrieve escrowed BitLocker recovery keys</span><code>T1555.006</code></li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v5c0 4.5 3.2 7.5 8 9 4.8-1.5 8-4.5 8-9V6l-8-3Z"/><path d="M12 8v6M9 11h6"/></svg></div>
+      <div class="hd"><p class="label">03 · Privilege escalation</p><h2>Become an administrator</h2><p>A normal employee login can end with directory-admin authority, up to the highest tenant roles.</p></div>
+      <span class="plus" aria-hidden="true">+</span>
+    </summary>
+    <ul>
+      <li><span>Assign directory roles, including Global Administrator</span><code>T1098.003</code></li>
+      <li><span>Activate eligible PIM roles and groups</span><code>T1548.005</code></li>
+      <li><span>Add group members and abuse group ownership</span><code>T1098</code></li>
+      <li><span>Take over applications and service principals by adding credentials or owners</span><code>T1098.001</code></li>
+      <li><span>Grant OAuth and application permissions</span><code>T1098.003</code></li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div>
+      <div class="hd"><p class="label">04 · Persistence</p><h2>Stay in after the password changes</h2><p>Resetting the victim's password does not evict the attacker.</p></div>
+      <span class="plus" aria-hidden="true">+</span>
+    </summary>
+    <ul>
+      <li><span>Register a second factor (software OATH/TOTP) on the compromised account</span><code>T1098.005</code></li>
+      <li><span>Plant inbox rules that forward or hide mail</span><code>T1137.005 · T1114.003</code></li>
+      <li><span>Add application and federated credentials to workload identities</span><code>T1098.001</code></li>
+      <li><span>Register an attacker-controlled device in Entra ID</span><code>T1098.005</code></li>
+      <li><span>Create a Temporary Access Pass</span><code>T1098</code></li>
+      <li><span>Stand up a Power Automate flow running under the identity's authority</span><code>T1648</code></li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2.4"/><circle cx="18" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><path d="M7.2 11 16 6.6M7.2 13 16 17.4"/></svg></div>
+      <div class="hd"><p class="label">05 · Lateral movement &amp; takeover</p><h2>Spread across the tenant</h2><p>Grows from one account to the organization: other mailboxes, shared SharePoint and Teams content, and tenant-wide app identities.</p></div>
+      <span class="plus" aria-hidden="true">+</span>
+    </summary>
+    <ul>
+      <li><span>Grant mailbox Full Access and Send As</span><code>T1098.002</code></li>
+      <li><span>Add a controlled principal as SharePoint site administrator</span><code>T1098</code></li>
+      <li><span>Pivot into each acquired identity and repeat the playbook</span><code>T1078.004</code></li>
+    </ul>
+  </details>
+</section>
+
+<section class="band" style="background:var(--bg2)">
+  <div class="wrap wide split" style="padding-top:64px;padding-bottom:64px;gap:48px">
+    <div style="flex:1 1 420px;min-width:0">
+      <p class="eyebrow">Then we take them away</p>
+      <h2 class="h2">Every technique proven comes with the exact fix.</h2>
+      <p class="mut" style="margin-top:20px;font-size:18px">Fixes are consolidated by root cause, so one change can block many moves, then ranked by impact. You can schedule tests as often as you like and start them from different user profiles, so you can confirm a path is closed and see how exposure changes from one role to the next.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===================== TEAM ===================== -->
+<main class="page" id="team">
+
+
+<section class="wrap wide split thead">
+  <div style="flex:1.5 1 580px;min-width:0">
+    <p class="eyebrow" style="margin-bottom:20px">Our story</p>
+    <h1>Our founders helped build autonomous network pentesting.<br><span class="red">Adverus is what they started next.</span></h1>
+    <p class="lede">Stolen logins now play a part in a large share of breaches. So our founders started Adverus, a new company, to bring the same idea, a real attacker you can run on demand, to the identity-driven world of Microsoft 365 and Entra ID.</p>
+  </div>
+  <div class="card lin">
+    <p class="label" style="margin-bottom:28px">Our founders' background</p>
+    <div class="steps">
+      <div><div class="rail"><i></i><b></b></div><div class="tx"><p class="k">Before Adverus</p><p class="t">Autonomous network pentesting</p><p class="d">At a previous company, our founders were part of the team that built an attacker able to move itself from a foothold to domain takeover.</p></div></div>
+      <div class="now"><div class="rail"><i></i></div><div class="tx"><p class="k">Adverus</p><p class="t">Microsoft 365 &amp; Entra ID</p><p class="d">A new company and a new platform, built from the ground up for cloud identity and the data behind it.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" hidden>
+  <div class="wrap close">
+    <h2 style="font-size:clamp(30px,4vw,52px);line-height:1.08;max-width:760px">Want to see what we built?</h2>
+    <p style="max-width:540px">Tell us a little about yourself and we will walk you through the platform.</p>
+    <a class="btn" href="#contact">Learn More</a>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap wide foot">
+    <b>Adversarial <span class="red">Truth.</span></b>
+    <span>© 2026 Adverus, Inc.</span>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
