@@ -1,6 +1,6 @@
 // Hash-based view routing (#home, #playbook, #team, #contact)
 (function () {
-  var views = ['home', 'playbook', 'team'];
+  var views = ['home', 'playbook', 'team']; // add 'faq' and unhide its menu link to bring the FAQ page back
   function route() {
     var h = (location.hash || '').slice(1) || 'home';
     var view = views.indexOf(h) >= 0 ? h : 'home';

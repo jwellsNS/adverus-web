@@ -17,7 +17,6 @@
 </head>
 <body>
 
-
 <header class="top">
   <div class="wrap wide">
     <a class="brand" href="#home">
@@ -27,15 +26,15 @@
     <nav aria-label="Main">
       <a class="l" href="#home" data-nav="home" aria-current="page">Home</a>
       <a class="l" href="#playbook" data-nav="playbook">Playbook</a>
-      <a class="l" href="#team" data-nav="team">Team</a>
-      <a class="btn" href="#contact" hidden>Learn More</a>
+      <a class="l" href="#team" data-nav="team">Our Story</a>
+      <a class="l" href="#faq" data-nav="faq" hidden>FAQ</a>
+      <a class="btn" href="#contact">Learn More</a>
     </nav>
   </div>
 </header>
 
 <!-- ===================== HOME ===================== -->
 <main class="page" id="home">
-
 
 <section class="hero">
   <div class="wrap wide">
@@ -52,14 +51,15 @@
       </div>
     </div>
     <div class="hero-r">
+    <p class="dtitle">Microsoft 365 attack path</p>
     <div class="diagram">
       <svg viewBox="10 0 690 440" role="img" aria-label="Illustration of an attack path. Left of a dividing line is what one compromised user can access: roles, groups and apps already held in Entra ID, plus Exchange, OneDrive and SharePoint, Teams, and Power Platform and Copilot. On the line, a credential found in that content is replayed. Right of the line is the blast radius: Entra ID privileged roles, Global Admin and sensitive data, with one attempt blocked by Conditional Access.">
         <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#ed1c24"/></marker>
-          <linearGradient id="br" x1="0" x2="1"><stop offset="0" stop-color="#d9141c" stop-opacity=".09"/><stop offset="1" stop-color="#d9141c" stop-opacity="0"/></linearGradient></defs>
+          <linearGradient id="br" x1="0" x2="1"><stop offset="0" stop-color="#d9141c" stop-opacity=".2"/><stop offset="1" stop-color="#d9141c" stop-opacity=".07"/></linearGradient></defs>
         <rect x="326" y="0" width="374" height="440" fill="url(#br)"/>
-        <path class="dv" d="M326,10 L326,430"/>
-        <text x="168.0" y="24" class="zh" text-anchor="middle">ONE USER'S ACCESS</text>
-        <text x="513.0" y="24" class="zh red" text-anchor="middle">BLAST RADIUS</text>
+        <path class="dv" d="M326,10 L326,258 M326,346 L326,430"/>
+        <text x="168.0" y="26" class="zh" text-anchor="middle">ONE USER'S ACCESS</text>
+        <text x="513.0" y="26" class="zh red" text-anchor="middle">BLAST RADIUS</text>
         <rect class="grp" x="350" y="40" width="208" height="134" rx="12"/>
         <text x="362" y="57" class="gl">ENTRA ID · IDENTITY &amp; APPS</text>
         <g class="ln fd">
@@ -129,40 +129,38 @@
   </div>
 </section>
 
-
 <section>
   <div class="wrap pad">
     <p class="eyebrow">Why it matters</p>
-    <h2 class="h2">Sooner or later, an attacker gets in. Know how big the blast radius is before it happens.</h2>
-    <p class="lede" style="max-width:none">A stolen login is almost inevitable, so the best preparation is to find out what an attacker could do once inside your tenant and what to change to minimize the damage.</p>
+    <h2 class="h2">Pentesting identifies an attacker's blast radius while you can still act on it.</h2>
+    <p class="lede" style="max-width:none">A stolen login is almost inevitable, so the best preparation is to learn how far an attacker could go once inside your tenant, what sensitive data they could reach, and what to change to minimize the damage.</p>
     <div class="grid3 four">
       <div class="card">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
-        <h3>Data they read</h3><p>Mail, files and Teams chats, often including other people's.</p>
+        <h3>What they read</h3><p>The attacker can open everything that user can: their mail, files and Teams chats, and whatever colleagues have shared with them.</p>
       </div>
       <div class="card">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/></svg>
-        <h3>Accounts they take</h3><p>Passwords and keys lying in that content open the next door.</p>
+        <h3>Who they become</h3><p>Passwords and keys saved in mail, files and chats let the attacker sign in as someone else.</p>
       </div>
       <div class="card">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5L3 8Z"/></svg>
-        <h3>Control they gain</h3><p>Admin rights, and a way back in even after the password changes.</p>
+        <h3>What they control</h3><p>Roles and permissions the user already holds can be turned into admin rights, and into a way back in that survives a password change.</p>
       </div>
       <div class="card">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2.4"/><circle cx="18" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><path d="M7.2 11 16 6.6M7.2 13 16 17.4"/></svg>
-        <h3>How far they spread</h3><p>From one account to other mailboxes, shared sites and the apps that run across the whole tenant.</p>
+        <h3>Where they spread</h3><p>From that one account, the attacker moves into other mailboxes, shared sites and the apps that serve the whole tenant.</p>
       </div>
     </div>
   </div>
 </section>
 
-
 <section class="band">
   <div class="wrap pad split">
     <div style="flex:1 1 420px;min-width:0">
-      <p class="eyebrow">The attack path</p>
-      <h2 class="big">See the whole attack path before an attacker does.</h2>
-      <p class="lede" style="max-width:480px">One assumed-breach login, then the moves a real attacker makes (read, harvest, escalate, persist, and reach the data worth stealing) in the order they'd make it. Adverus proves what could be taken without taking any of it.</p>
+      <p class="eyebrow">What a test shows</p>
+      <h2 class="big">Proven attack paths.<br><span class="red">Tested defenses.</span></h2>
+      <p class="lede" style="max-width:480px">Adverus operates as a user you select, replicating what an attacker could do if that account were compromised. Each technique it tests comes back as proven or blocked, so you can see what an attacker could reach and which of your controls held. Data is only read, and any change made to prove a technique is cleaned up by the platform.</p>
     </div>
     <div class="matrix">
       <div class="hd">
@@ -184,59 +182,65 @@
   <div class="wrap" style="padding-top:64px;padding-bottom:64px">
     <p class="eyebrow">Your security stack</p>
     <h2 class="h2">Keep your security stack. <span class="red">Validate it with Adverus.</span></h2>
-    <p class="lede" style="max-width:none">Adverus works alongside your existing posture and detection tools, testing your controls against real attacker actions to show which attack paths they block and where gaps remain.</p>
+    <p class="lede" style="max-width:none">Configuration scans tell you how your tenant is configured. Detection and response tools help identify attacks as they occur. But what could an attacker actually accomplish if a user account were compromised?</p>
+    <p class="lede" style="max-width:none" data-p2>Adverus answers that question by executing real attack techniques within your Microsoft 365 tenant, validating your defenses before an attacker puts them to the test.</p>
     <div class="stack">
       <div class="card">
-        <p class="k">Posture and configuration</p>
+        <p class="k">Configuration scans</p>
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg>
-        <h3>How you are configured</h3>
-        <p>Settings, secure scores and best-practice gaps.</p>
+        <h3>Are we configured securely?</h3>
+        <dl><dt>What it does</dt><dd>Evaluates tenant settings, policies and permissions against security best practices and established benchmarks.</dd><dt>What it tells you</dt><dd>Where your configuration falls short and what you should change.</dd></dl>
       </div>
       <div class="card">
         <p class="k">Detection and response</p>
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4l3-8 4 16 3-8h6"/></svg>
-        <h3>What is happening now</h3>
-        <p>Alerts and response when an attack is underway.</p>
+        <h3>Can we detect an attack?</h3>
+        <dl><dt>What it does</dt><dd>Monitors sign-ins, activity and security events for indicators of suspicious or malicious behavior.</dd><dt>What it tells you</dt><dd>When a potential threat requires investigation or response.</dd></dl>
       </div>
       <div class="card adv">
         <span class="tag">The missing piece</span>
         <p class="k">Adverus penetration testing</p>
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
-        <h3>What an attacker could do</h3>
-        <p>The gaps an attacker could use, and proof of whether your controls stop them, before a breach.</p>
+        <h3>What could an attacker do?</h3>
+        <dl><dt>What it does</dt><dd>Replicates the conditions of a user account compromise and executes real attack techniques within your Microsoft 365 tenant.</dd><dt>What it tells you</dt><dd>What an attacker could access, how far they could move, what they could compromise, and which security controls would stop them.</dd></dl>
       </div>
+    </div>
+    <div class="sum">
+      <p>Configuration scans find misconfigurations.</p>
+      <p>Detection tools watch for threats.</p>
+      <p class="hot">Adverus proves what an attacker could do.</p>
     </div>
   </div>
 </section>
 
-
 <section class="band how">
   <div class="wrap pad">
     <p class="eyebrow">How it works</p>
-    <h2 class="h2">A real attack, run safely, in four simple steps.</h2>
+    <h2 class="h2">From one user to a remediation plan in four steps.</h2>
     <ol class="flow">
-      <li><div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/></svg><h3>Pick a starting user</h3><p>Choose any user in the tenant. That's the attacker's way in.</p></div></li>
-      <li><div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg><h3>It attacks on its own</h3><p>Adverus signs in as them and works through the playbook of real attacker techniques.</p></div></li>
-      <li><div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h10a5 5 0 0 1 0 10H8"/><path d="m8 5-4 4 4 4"/></svg><h3>It cleans up</h3><p>Every change is reversed and double-checked. Nothing is left behind.</p></div></li>
-      <li><div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="m9 14 2 2 4-4"/></svg><h3>You get the fixes</h3><p>A plain-English report of what was reached, and exactly what to change.</p></div></li>
+      <li><div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/></svg><h3>Choose a user</h3><p>You choose any user in the tenant and authorize Adverus to test as that user. That could be a standard user, a finance manager, a help desk technician or an executive.</p></div></li>
+      <li><div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg><h3>Adverus goes to work</h3><p>Adverus works through its playbook on its own, starting with only the access that user has and gaining more only the way an attacker would.</p></div></li>
+      <li><div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="m9 14 2 2 4-4"/></svg><h3>Your remediation plan</h3><p>A plain-English report shows what was proven, what was blocked and how to remediate.</p></div></li>
+      <li><div class="card"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h10a5 5 0 0 1 0 10H8"/><path d="m8 5-4 4 4 4"/></svg><h3>The platform cleans up</h3><p>When you start the cleanup, the platform reverses the changes it made while proving a technique.</p></div></li>
     </ol>
   </div>
 </section>
+
 
 <section class="band">
   <div class="wrap pad">
     <p class="eyebrow">Ongoing testing</p>
     <h2 class="h2">Test any user, any role, any time.</h2>
-    <p class="lede" style="max-width:none">Testing from one user is valuable, because it shows exactly what an attacker could reach from that login. But no two users in a tenant hold the same access. A front-line employee, a finance manager, a help desk technician and an executive each open a different path, and the tenant itself keeps changing as people join and leave, apps are granted new permissions and settings are adjusted. Adverus lets you test again from any user you choose, so you can see how the picture differs from one role to the next, confirm it still holds after every change, and check that each fix you make has closed the path it was meant to close.</p>
+    <p class="lede" style="max-width:none">Testing from one user is valuable because it shows what an attacker could reach from that login. But no two users in a tenant hold the same access, and the tenant itself keeps changing as people join and leave, apps are granted new permissions and settings are adjusted. Adverus lets you test again from any user you choose, whenever you choose.</p>
     <div class="grid3 four">
       <div class="card">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-5.5 6.5-5.5s6.5 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5c2.5 0 4.5 1.5 4.5 4.5"/></svg>
         <h3>Different users</h3>
-        <p>Start from a front-line employee, then a manager, then an executive. Each login reaches different mail, files and chats, and each test shows you that user's blast radius.</p>
+        <p>Start from a standard user, then a manager, then an executive. Each login reaches different mail, files and chats, and each test shows you that user's blast radius.</p>
       </div>
       <div class="card">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/></svg>
-        <h3>Different role types</h3>
+        <h3>Privileged accounts</h3>
         <p>A user with help desk rights or an admin role in Entra ID opens paths that an ordinary user cannot. Test those accounts to see how far their extra access goes.</p>
       </div>
       <div class="card">
@@ -253,17 +257,16 @@
   </div>
 </section>
 
-
 <section class="band fin" id="contact">
-  <div class="wrap ftop" hidden>
+  <div class="wrap ftop">
     <div style="flex:1.1 1 440px;min-width:0">
       <p class="eyebrow">Learn more</p>
       <h2>What could one stolen login reach <span class="red">in your tenant?</span></h2>
       <p class="lede" style="max-width:520px">Tell us a little about yourself and we will be in touch to walk you through the platform.</p>
       <ul class="walk">
-        <li><b>The platform.</b> How Adverus tests a Microsoft 365 tenant, starting from one user login.</li>
-        <li><b>The evidence.</b> The report it produces, showing what was reached and the proof behind each finding.</li>
-        <li><b>The fixes.</b> How it names the changes that close those paths, grouped by root cause and ranked by impact.</li>
+        <li><b>The test.</b> How Adverus tests a Microsoft 365 tenant, starting from one user login.</li>
+        <li><b>The evidence.</b> The report Adverus produces, showing what was reached and the proof behind each finding.</li>
+        <li><b>The remediation.</b> How the report names the steps that close those paths, grouped by root cause and ranked by impact.</li>
       </ul>
     </div>
     <div class="show">
@@ -290,30 +293,23 @@
       </div>
     </div>
   </div>
-  <div class="wrap safe">
-    <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><div><h3>Safe on live tenants</h3><p>Nothing destructive. Data is read, never taken.</p></div></div>
-    <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><div><h3>A clear answer</h3><p>Each technique in the playbook comes back proven, blocked or ruled out.</p></div></div>
-    <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><div><h3>Hours, not weeks</h3><p>No pentester needed to run it.</p></div></div>
-    <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><div><h3>On your schedule</h3><p>Test as often as the tenant changes, starting from any user you choose. There is no per-test charge, so re-testing after every change and every fix costs nothing extra.</p></div></div>
-  </div>
 </section>
 </main>
 
 <!-- ===================== PLAYBOOK ===================== -->
 <main class="page" id="playbook">
 
-
 <section class="wrap wide phead">
   <p class="eyebrow" style="margin-bottom:20px">The playbook</p>
   <h1 class="h1" style="line-height:1.02">The attacker's playbook.</h1>
-  <p class="lede" style="font-size:21px;max-width:none">Attacker techniques across Microsoft 365 and Entra ID, grouped by what the attacker achieves and mapped to MITRE ATT&amp;CK. Each one runs under a controlled identity's authority.</p>
+  <p class="lede" style="font-size:21px;max-width:none">These are the attack techniques Adverus tests across Microsoft 365 and Entra ID, grouped by what an attacker achieves and mapped to MITRE ATT&amp;CK. Adverus carries out each one as the user you select, and the platform cleans up any change made to prove a technique. What a test proves depends on the user's access, how the tenant is set up and which security controls are in place.</p>
 </section>
 
 <section class="wrap wide groups">
   <details open>
     <summary>
       <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.8" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
-      <div class="hd"><p class="label">01 · Recon &amp; data access</p><h2>See everything the user can</h2><p>Reads whatever the employee could, often more: colleagues', teams' and executives' mail, files and chats the access reaches.</p></div>
+      <div class="hd"><p class="label">01 · Recon &amp; data access</p><h2>See everything the user can</h2><p>The attacker reads whatever the user can reach, including mail, files and chats that colleagues, teams and executives have shared.</p></div>
       <span class="plus" aria-hidden="true">+</span>
     </summary>
     <ul>
@@ -333,7 +329,7 @@
   <details>
     <summary>
       <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/></svg></div>
-      <div class="hd"><p class="label">02 · Credential harvesting &amp; reuse</p><h2>Turn access into more access</h2><p>One breached user cascades into many, each opening more data and privilege.</p></div>
+      <div class="hd"><p class="label">02 · Credential harvesting &amp; reuse</p><h2>Turn access into more access</h2><p>One breached user can cascade into many, each opening more data and privilege.</p></div>
       <span class="plus" aria-hidden="true">+</span>
     </summary>
     <ul>
@@ -346,7 +342,7 @@
   <details>
     <summary>
       <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v5c0 4.5 3.2 7.5 8 9 4.8-1.5 8-4.5 8-9V6l-8-3Z"/><path d="M12 8v6M9 11h6"/></svg></div>
-      <div class="hd"><p class="label">03 · Privilege escalation</p><h2>Become an administrator</h2><p>A normal employee login can end with directory-admin authority, up to the highest tenant roles.</p></div>
+      <div class="hd"><p class="label">03 · Privilege escalation</p><h2>Become an administrator</h2><p>A normal user login can end with directory-admin authority, up to the highest tenant roles.</p></div>
       <span class="plus" aria-hidden="true">+</span>
     </summary>
     <ul>
@@ -361,7 +357,7 @@
   <details>
     <summary>
       <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div>
-      <div class="hd"><p class="label">04 · Persistence</p><h2>Stay in after the password changes</h2><p>Resetting the victim's password does not evict the attacker.</p></div>
+      <div class="hd"><p class="label">04 · Persistence</p><h2>Stay in after the password changes</h2><p>Resetting the user's password may not remove the attacker.</p></div>
       <span class="plus" aria-hidden="true">+</span>
     </summary>
     <ul>
@@ -377,7 +373,7 @@
   <details>
     <summary>
       <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff4d55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2.4"/><circle cx="18" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><path d="M7.2 11 16 6.6M7.2 13 16 17.4"/></svg></div>
-      <div class="hd"><p class="label">05 · Lateral movement &amp; takeover</p><h2>Spread across the tenant</h2><p>Grows from one account to the organization: other mailboxes, shared SharePoint and Teams content, and tenant-wide app identities.</p></div>
+      <div class="hd"><p class="label">05 · Lateral movement &amp; takeover</p><h2>Spread across the tenant</h2><p>The attacker grows from one account to the organization by reaching other mailboxes, shared SharePoint and Teams content and tenant-wide app identities.</p></div>
       <span class="plus" aria-hidden="true">+</span>
     </summary>
     <ul>
@@ -391,9 +387,9 @@
 <section class="band" style="background:var(--bg2)">
   <div class="wrap wide split" style="padding-top:64px;padding-bottom:64px;gap:48px">
     <div style="flex:1 1 420px;min-width:0">
-      <p class="eyebrow">Then we take them away</p>
-      <h2 class="h2">Every technique proven comes with the exact fix.</h2>
-      <p class="mut" style="margin-top:20px;font-size:18px">Fixes are consolidated by root cause, so one change can block many moves, then ranked by impact. You can schedule tests as often as you like and start them from different user profiles, so you can confirm a path is closed and see how exposure changes from one role to the next.</p>
+      <p class="eyebrow">Then you close them</p>
+      <h2 class="h2">Each proven technique comes with remediation steps.</h2>
+      <p class="mut" style="margin-top:20px;font-size:18px">Remediation steps are consolidated by root cause, so one step can block many techniques, then ranked by impact. You can test again as often as you like and start from different users, so you can confirm a path is closed and see how exposure changes from one role to the next.</p>
     </div>
   </div>
 </section>
@@ -402,23 +398,22 @@
 <!-- ===================== TEAM ===================== -->
 <main class="page" id="team">
 
-
 <section class="wrap wide split thead">
   <div style="flex:1.5 1 580px;min-width:0">
     <p class="eyebrow" style="margin-bottom:20px">Our story</p>
-    <h1>Our founders helped build autonomous network pentesting.<br><span class="red">Adverus is what they started next.</span></h1>
-    <p class="lede">Stolen logins now play a part in a large share of breaches. So our founders started Adverus, a new company, to bring the same idea, a real attacker you can run on demand, to the identity-driven world of Microsoft 365 and Entra ID.</p>
+    <h1>Our founders helped pioneer autonomous pentesting for the network.<br><span class="red">Now they have built it for Microsoft 365.</span></h1>
+    <p class="lede">After network pentesting, our founders moved on to a new attack surface: Microsoft 365, which holds a business's identities, communications, documents and applications. They started Adverus as a new company to build autonomous Microsoft 365 penetration testing, so organizations can see what an attacker could accomplish if a user account were compromised.</p>
   </div>
   <div class="card lin">
     <p class="label" style="margin-bottom:28px">Our founders' background</p>
     <div class="steps">
-      <div><div class="rail"><i></i><b></b></div><div class="tx"><p class="k">Before Adverus</p><p class="t">Autonomous network pentesting</p><p class="d">At a previous company, our founders were part of the team that built an attacker able to move itself from a foothold to domain takeover.</p></div></div>
-      <div class="now"><div class="rail"><i></i></div><div class="tx"><p class="k">Adverus</p><p class="t">Microsoft 365 &amp; Entra ID</p><p class="d">A new company and a new platform, built from the ground up for cloud identity and the data behind it.</p></div></div>
+      <div><div class="rail"><i></i><b></b></div><div class="tx"><p class="k">Before Adverus</p><p class="t">Autonomous network pentesting</p><p class="d">At a previous company, our founders were part of the team that built a platform to test a company's network the way an attacker would, without a pentester guiding each step.</p></div></div>
+      <div class="now"><div class="rail"><i></i></div><div class="tx"><p class="k">Adverus</p><p class="t">Microsoft 365 &amp; Entra ID</p><p class="d">A new platform, built from the ground up to test Microsoft 365 and Entra ID.</p></div></div>
     </div>
   </div>
 </section>
 
-<section class="band" hidden>
+<section class="band">
   <div class="wrap close">
     <h2 style="font-size:clamp(30px,4vw,52px);line-height:1.08;max-width:760px">Want to see what we built?</h2>
     <p style="max-width:540px">Tell us a little about yourself and we will walk you through the platform.</p>
@@ -427,10 +422,55 @@
 </section>
 </main>
 
+<!-- ===================== FAQ ===================== -->
+<main class="page" id="faq">
+
+<section class="wrap wide phead">
+  <h1 class="h1" style="line-height:1.02">Frequently asked questions.</h1>
+</section>
+<section class="wrap wide" style="padding-bottom:64px">
+    <p class="faq-h" style="margin-top:0">About the test</p>
+    <div class="faq">
+      <details><summary><span class="q">Why does a test start from a compromised login?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">A stolen login is almost inevitable, so the useful question is what happens next. Starting from one user's access shows which gaps an attacker could use, how far they could get and what they could reach.</p></details>
+      <details><summary><span class="q">What do we need to do to start a test?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">You choose one user in the tenant and give Adverus a way to sign in as that user, either with the account's credentials or with a completed sign-in. There is nothing to install in the tenant and no agent to deploy. Adverus then starts with only the access that user has, in the same way an attacker who had stolen that login would.</p></details>
+      <details><summary><span class="q">Does Adverus need admin access to our tenant?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">No. A test starts from one user that you choose, and Adverus is given access to that one login for the length of the test. It does not need a standing admin account in the tenant.</p></details>
+      <details><summary><span class="q">Which parts of Microsoft 365 does Adverus test?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">Adverus tests Exchange, OneDrive, SharePoint, Teams, Power Platform and Copilot, along with the roles, groups and applications in Entra ID. The Playbook page lists the techniques it tests.</p></details>
+      <details><summary><span class="q">How long does a test take?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">Once a test is started, Adverus works on its own, so nobody has to sit with it. How long it takes depends on the size of the tenant and on how much the chosen user can reach.</p></details>
+      <details><summary><span class="q">What do we get at the end of a test?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">You get a plain-English report that shows which techniques were proven and which were blocked, with remediation steps grouped by root cause and ranked by impact.</p></details>
+      <details><summary><span class="q">Does Adverus fix the issues it finds?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">No. Adverus gives you the remediation steps for each finding, and you or your provider make the changes. You can then test again to confirm a path is closed.</p></details>
+      <details><summary><span class="q">Does Adverus replace our configuration scans or detection tools?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">No. Configuration scans, detection tools and penetration testing each answer a different question, and Adverus is designed to work alongside the tools you already have.</p></details>
+    </div>
+    <p class="faq-h">Safety and data</p>
+    <div class="faq">
+      <details><summary><span class="q">Is it safe to test a live tenant?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">Adverus is built to test a live tenant without harming it. It proves a finding by reading, and where needed by making small changes that are recorded so the platform can reverse them when you start the cleanup.</p></details>
+      <details><summary><span class="q">What changes does a test make, and can they be undone?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">To prove that a gap can really be used, a test may create or change certain objects in the tenant, such as app registrations, service principals, directory role assignments, credentials, authentication methods and mailbox rules, and it may gain higher privileges along the way. These changes are recorded so the platform can reverse them when you start the cleanup.</p></details>
+      <details><summary><span class="q">What will Adverus not do?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">Adverus does not delete or alter your data, interrupt service or take actions that cannot be undone, such as resetting a password. When it finds that an attacker could do one of those things, it reports that as a finding instead of carrying it out.</p></details>
+      <details><summary><span class="q">Will a test set off alerts in our security tools?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">It can. Adverus behaves like an attacker who has taken over the account, so it performs real sign-ins and real actions that Microsoft records in the tenant's logs, and it does not try to hide them. Depending on how your security tools are set up, some of that activity may raise alerts. We recommend telling whoever monitors the tenant that a test is under way, so it is not mistaken for a real incident and you can see what was noticed.</p></details>
+      <details><summary><span class="q">How is a test different from a real attack?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">A test is carried out only on a tenant you own or are authorized to assess, and only from the user you select. Adverus behaves the way an attacker would so the results are realistic, but its purpose is to find and prove weaknesses so they can be fixed, and the changes it makes are recorded so they can be reversed.</p></details>
+      <details><summary><span class="q">What happens to our data?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">Adverus does not take data out of your tenant. It reads what the selected user can reach in order to show what an attacker could access. The results of each test are kept in the platform for a period you control, and the default is 60 days.</p></details>
+      <details><summary><span class="q">How do you handle and store the account password?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">We hold it for as little time as possible and only to do the one thing the test needs, which is to sign in to Microsoft as the user you selected. During a test the password is kept in memory only, tied to that single test, and it is never written to disk or to our logs. We use it to sign in to Microsoft directly, the same way the account's owner does, and it is destroyed when the test finishes. If the account is protected by multi-factor authentication, a password on its own will not get in, so in that case the test is started from a one-time interactive sign-in instead.</p></details>
+    </div>
+    <p class="faq-h">For managed service providers</p>
+    <div class="faq">
+      <details><summary><span class="q">Can an MSP use Adverus across its clients' tenants?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">Yes. Adverus is a multi-tenant platform, so an MSP can manage testing for all of its clients' tenants from one place, with each client's tests and results kept under that client's tenant.</p></details>
+      <details><summary><span class="q">Can we bring results into our own tools?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">Yes. Adverus has its own interface and an API, so an MSP that already has a client dashboard can pull findings and remediation steps into it.</p></details>
+      <details><summary><span class="q">Who carries out the remediation for a client?</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">That is up to the MSP and its client. Adverus supplies the remediation steps and leaves the work to whoever manages the tenant.</p></details>
+    </div>
+</section>
+
+<section class="band" style="background:var(--bg2)">
+  <div class="wrap close">
+    <h2 style="font-size:clamp(30px,4vw,52px);line-height:1.08;max-width:760px">Have a question we did not answer?</h2>
+    <p style="max-width:540px">Tell us a little about yourself and we will be in touch.</p>
+    <a class="btn" href="#contact">Learn More</a>
+  </div>
+</section>
+</main>
+
 <footer class="band">
   <div class="wrap wide foot">
     <b>Adversarial <span class="red">Truth.</span></b>
-    <span>© 2026 Adverus, Inc.</span>
+    <span>© 2027 Adverus, Inc.</span>
   </div>
 </footer>
 
